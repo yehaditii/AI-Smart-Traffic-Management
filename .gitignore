@@ -1,8 +1,7 @@
 
-# Python
+# Python cache
 __pycache__/
 *.py[cod]
-*.pyo
 
 # Virtual environment
 .venv/
@@ -14,17 +13,19 @@ env/
 *.pt
 *.pth
 
-# Large video files
+# Video files
 *.mp4
 *.avi
 *.mov
 
-# IDE
+# IDE and editor
 .vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
 
 # OS files
 .DS_Store
 Thumbs.db
-
-# Logs
-*.log
